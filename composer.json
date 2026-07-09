@@ -1,0 +1,14 @@
+{
+    "name": "ayushjais1/food-wastage-management-system",
+    "description": "A web-based platform designed to bridge the gap between food donors (restaurants/hotels) and NGOs to reduce food wastage and feed the needy",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
